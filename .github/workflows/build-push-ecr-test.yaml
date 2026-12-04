@@ -16,5 +16,6 @@ jobs:
       aws_account_id: "269235677084"
       aws_region: us-east-1
       ecr_repository: elara
+      dockerfile: elara-agent/Dockerfile
     secrets:
       AWS_ROLE_ARN: ${{ secrets.AWS_ROLE_ARN }}
